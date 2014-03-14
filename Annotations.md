@@ -5,12 +5,12 @@
 
 # Method Annotations 
 * [@Consumes](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Consumes)
-* @DELETE
-* @GET
+* [@DELETE](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@DELETE)
+* [@GET](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@GET)
 * @Path
-* @POST
+* [@POST](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@POST)
 * @Produces
-* @PUT
+* [@PUT](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@PUT)
 
 # Parameter Annotations
 * @ContentParam
