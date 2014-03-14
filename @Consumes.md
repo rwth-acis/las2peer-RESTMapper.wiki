@@ -2,7 +2,7 @@
 One can specify different methods to handle different formats, e.g. a method can handle _"text/plain"_ and another _"text/cvs"_.
 Wildcards like _"video/*"_ can be also used for generalization.
 
-Used as a class annotation **@Consumes** provides a default for all methods of this class, who lack a **@Consumes** annotation.
+Used as a class annotation **@Consumes** provides a default value for all methods of this class, who lack a **@Consumes** annotation.
 
 ### Examples
 
