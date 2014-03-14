@@ -1,7 +1,7 @@
 # Class Annotations
 * [@Consumes](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Consumes)
-* @Path
-* @Produces
+* [@Path](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Path)
+* [@Produces](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Produces)
 
 # Method Annotations 
 * [@Consumes](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Consumes)
@@ -13,9 +13,9 @@
 * [@PUT](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@PUT)
 
 # Parameter Annotations
-* @ContentParam
-* @DefaultValue
-* @HeaderParam
-* @HttpHeaders
-* @PathParam
-* @QueryParam
+* [@ContentParam](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@ContentParam)
+* [@DefaultValue](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@DefaultValue)
+* [@HeaderParam](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@HeaderParam)
+* [@HttpHeaders](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@HttpHeaders)
+* [@PathParam](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@PathParam)
+* [@QueryParam](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@QueryParam)
