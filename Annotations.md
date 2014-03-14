@@ -7,9 +7,9 @@
 * [@Consumes](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Consumes)
 * [@DELETE](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@DELETE)
 * [@GET](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@GET)
-* @Path
+* [@Path](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Path)
 * [@POST](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@POST)
-* @Produces
+* [@Produces](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Produces)
 * [@PUT](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@PUT)
 
 # Parameter Annotations
