@@ -1,10 +1,10 @@
 # Class Annotations
-* @Consumes
+* [@Consumes](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Consumes)
 * @Path
 * @Produces
 
 # Method Annotations 
-* @Consumes
+* [@Consumes](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Consumes)
 * @DELETE
 * @GET
 * @Path
