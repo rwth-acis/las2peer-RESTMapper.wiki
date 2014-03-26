@@ -8,7 +8,6 @@ Currently RESTmapper supports only simple types as parameter and return types:
 * double
 * char
 * boolean
-
 * String
 * Integer
 * Byte
