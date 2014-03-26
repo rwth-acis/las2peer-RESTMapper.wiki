@@ -1,5 +1,5 @@
 **@HeaderParam** maps the value of a header field to parameter.
-It requires two fields: a **name **(which header field) and a **defaultValue **(if header field does not exist).
+It requires two fields: a **name** (which header field) and a **defaultValue** (if header field does not exist).
 
 ### Examples
 ```java
