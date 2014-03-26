@@ -1,4 +1,4 @@
-**@Consumes** is used to specify which MIME-Types of a POST request a method accepts.
+**@Consumes** is used to specify which MIME-types of a POST request a method accepts.
 One can specify different methods to handle different formats, e.g. a method can handle _"text/plain"_ and another _"text/cvs"_.
 Wildcards like _"video/*"_ can also be used for generalization.
 
