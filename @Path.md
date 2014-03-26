@@ -1,7 +1,7 @@
 **@Path** defines the URI path a method is mapped to. If you send a request to `http://www.myserver.com:8546/users/frank43/lastOrder` the last part of the URI (`users/frank43/lastOrder`) is used as the path to identify the correct method. 
 
 Paths can contain variables, which can be used as method parameters. A variable is noted inside braces {}.
-To use a variable from path as a method parameter, use the **[@PathParam](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@PathParam)** annotation.
+To use a variable from a path as a method parameter, use the **[@PathParam](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@PathParam)** annotation.
 
 You can have multiple methods with the same path, but you should differentiate them using additional [method annotations](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/Annotations#method-annotations)
 
