@@ -1,7 +1,7 @@
 The RESTMapper provides a command line tool that helps with the debugging.
 Just invoke the main method of `i5.las2peer.restMapper.tools.CommandLine`.
 
-To create an XML from an existing class (it must be in the classpath) use:
+To create a XML from an existing class (it must be in the classpath) use:
 
 `create <className> <output>`
 
