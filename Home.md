@@ -1,4 +1,5 @@
 Welcome to the LAS2peer-RESTMapper wiki!
+
 LAS2peer-RESTMapper is a small library, which allows to map [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) requests to method calls.
 
 
