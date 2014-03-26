@@ -7,7 +7,7 @@ If used as a class annotation, **@Produces** provides a default value for all me
 ```java
 @GET
 @Produces("audio/mpeg")
-public String method2()
+public String method1()
 {
     return "tadadum";
 }
