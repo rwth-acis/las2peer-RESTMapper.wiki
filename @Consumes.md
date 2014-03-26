@@ -5,17 +5,18 @@ Wildcards like _"video/*"_ can also be used for generalization.
 If used as a class annotation, **@Consumes** provides a default value for all methods of this class, which lack a **@Consumes** annotation.
 
 ### Examples
+```java
+@POST
+@Consumes({"audio/ogg","audio/mpeg"})
+public String method1(@ContentParam String content)
+{
+    return content;
+}
 
-    @POST
-    @Consumes({"audio/ogg","audio/mpeg"})
-    public String method1(@ContentParam String content)
-    {
-        return content;
-    }
-
-    @POST
-    @Consumes("video/*")
-    public int method2(@ContentParam String content)
-    {
-        return content;
-    }
+@POST
+@Consumes("video/*")
+public int method2(@ContentParam String content)
+{
+    return content;
+}
+```
