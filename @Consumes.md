@@ -1,8 +1,8 @@
 **@Consumes** is used to specify which MIME-Types of a POST request a method accepts.
 One can specify different methods to handle different formats, e.g. a method can handle _"text/plain"_ and another _"text/cvs"_.
-Wildcards like _"video/*"_ can be also used for generalization.
+Wildcards like _"video/*"_ can also be used for generalization.
 
-Used as a class annotation **@Consumes** provides a default value for all methods of this class, who lack a **@Consumes** annotation.
+If used as a class annotation, **@Consumes** provides a default value for all methods of this class, which lack a **@Consumes** annotation.
 
 ### Examples
 
