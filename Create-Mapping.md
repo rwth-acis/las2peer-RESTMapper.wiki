@@ -7,7 +7,7 @@ When using annotations it automatically creates a XML file representation intern
 
 But there might be cases, where manual XML creation is necessary. For example if you have a 3rd party library, without access to the source code and want to use parts of it for a REST service.
 
-To create an XML from the annotated code, use the static method **getMethodsAsXML** it expects the class of your service and returns the resulting XML file.
+To create a XML from the annotated code, use the static method **getMethodsAsXML** it expects the class of your service and returns the resulting XML file.
 
 If you have manually created XML files, you can import them using **readAllXMLFromDir** where you have to specify a directory containing your XML files. The method returns an array of XML files, which can be merged into one single XML using **mergeXMLs**.
 
