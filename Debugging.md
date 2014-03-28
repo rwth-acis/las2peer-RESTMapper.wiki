@@ -14,7 +14,7 @@ To validate a XML file use:
 
 Where xmlFile is the path to the XML file to validate.
 The console output will contain errors found while validating or a "valid!", if the XML file is correct.
-Validation checks the XML using a[XSD-Schema](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/XML) file and additionally checks for correct formatting of [@Path](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Path) i.e. if braces are set correctly and if variables used by [@PathParam](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@PathParam) are included in @Path.
+Validation checks the XML using a [XSD-Schema](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/XML) file and additionally checks for correct formatting of [@Path](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Path) i.e. if braces are set correctly and if variables used by [@PathParam](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@PathParam) are included in @Path.
 
 
 ### Examples
