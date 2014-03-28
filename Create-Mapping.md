@@ -1,4 +1,5 @@
 As a service developer you have basically two ways of specifying a mapping for REST requests:
+
 1. Use [Annotations](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/Annotations)
 2. Create a [XML](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/XML) file manually
 
