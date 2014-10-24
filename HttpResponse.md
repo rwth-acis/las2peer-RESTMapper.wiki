@@ -3,7 +3,7 @@
 The constructor expects the response value as a string and optionally the response code.
 If no response code is provided, 200 is used as a default.
 Header values can be set using `setHeader(field,value)`.
-Tu specify the **Content-Type** you should use the [@Produces](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Produces) annotation.
+To specify the **Content-Type** you should use the [@Produces](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Produces) annotation.
 
 ### Examples
 ```java
