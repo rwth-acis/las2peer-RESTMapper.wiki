@@ -8,7 +8,7 @@ Typical use case is the provision of Swagger resource listings and API declarati
 
 ## Swagger Annotations
 
-Most of the annotations required for Swagger document generation are defined by developers anyways, since they are required for proper las2peer service invocations anyways. Thus, developers only have to provide an extended set of class and method annotations in their service code. Each of these annotations are described in the following.
+Most of the annotations required for Swagger document generation are defined by developers anyways, since they are required for proper las2peer service invocations anyways. Thus, developers only have to provide an extended set of class and method annotations in their service code. Each of these annotations is described in the following.
 
 A fully annotated example class is available [here](https://github.com/rwth-acis/LAS2peer-RESTMapper/blob/master/src/test/java/i5/las2peer/restMapper/SurveyService.java).
 
