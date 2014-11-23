@@ -13,5 +13,5 @@ For RESTful las2peer services with respective annotations RESTMapper provides th
 * [Swagger](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/Swagger)
 
 # Examples
-[Compact Example Class](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/Compact-Example-Class)
-[Swagger Example Class](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/Swagger-Example-Class)
+* [Compact Example Class](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/Compact-Example-Class)
+* [Swagger Example Class](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/Swagger-Example-Class)
