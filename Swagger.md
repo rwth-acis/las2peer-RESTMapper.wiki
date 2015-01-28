@@ -22,7 +22,7 @@ Example:
 ```
 @ApiInfo(
   title="MobSOS Surveys",
-  description="A simple RESTful service for item management."
+  description="A simple RESTful service for item management.",
   termsOfServiceUrl="http://items.io/tos",
   contact="adam@items.io",
   license="MIT",
