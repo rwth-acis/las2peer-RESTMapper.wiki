@@ -11,3 +11,6 @@ public String method1(@ContentParam String content)
     return content;
 }
 ```
+To call the function you may use curl like:
+
+curl --data "content=Hello World!" localhost:8080/$serviceName$/method1
