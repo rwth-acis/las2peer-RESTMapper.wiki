@@ -10,4 +10,4 @@ public boolean method1()
 ```
 To call the function you may use curl like:
 
-curl -X PUT -d arg=val -d arg2=val2 localhost:8080/$serviceName$/method1
+`curl -X PUT -d arg=val -d arg2=val2 localhost:8080/$serviceName$/method1`
