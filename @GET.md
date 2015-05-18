@@ -10,4 +10,4 @@ public boolean method1()
 ```
 To call the function you may use curl like:
 
-`curl http://localhost:8080/example/method1`
+`curl http://localhost:8080/$serviceName$/method1`
