@@ -9,3 +9,6 @@ public String method1(@HeaderParam(name="User-Agent",defaultValue = "") String a
     return agent;
 }
 ```
+To call the function you may use curl like:
+
+`curl --header "User-Agent:MyAgent 1.0" http://localhost:8080/$serviceName$/method1`
