@@ -11,3 +11,6 @@ public String method1(@QueryParam(name="age",defaultValue = "80") int age, @Quer
     return job;
 }
 ```
+To call the function you may use curl like:
+
+`curl -X PUT -d age=60 -d job=ceo http://localhost:8080/$serviceName$/method1`
