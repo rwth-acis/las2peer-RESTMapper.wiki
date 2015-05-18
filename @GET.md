@@ -8,3 +8,6 @@ public boolean method1()
     return true;
 }
 ```
+To call the function you may use curl like:
+
+`curl http://localhost:8080/example/method1`
