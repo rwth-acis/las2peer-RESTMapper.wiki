@@ -13,3 +13,6 @@ public String method1(@HttpHeaders String headers)
     return headers;
 }
 ```
+To call the function you may use curl like:
+
+`curl --header "field1:value1" --header "field2:value2" --header "field3:value3" http://localhost:8080/$serviceName$/method1`
