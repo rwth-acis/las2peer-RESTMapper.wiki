@@ -23,3 +23,7 @@ public String method1(@PathParam("id") String id, @PathParam("month") int month)
     return result;
 }
 ```
+
+To call the function you may use curl like:
+
+`curl http://localhost:8080/$serviceName$/users/123456/orders/months/2`
