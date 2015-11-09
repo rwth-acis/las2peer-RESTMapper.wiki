@@ -1,21 +1,6 @@
-# Class Annotations
-* [@Consumes](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Consumes)
-* [@Path](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Path)
-* [@Produces](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Produces)
-
-# Method Annotations 
-* [@Consumes](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Consumes)
-* [@DELETE](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@DELETE)
-* [@GET](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@GET)
-* [@Path](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Path)
-* [@POST](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@POST)
-* [@Produces](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@Produces)
-* [@PUT](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@PUT)
+# Service Class Annotations
+* [@Version] Sets the version number for this service class. Should be the same as in the @SwaggerDefinition annotation.
 
 # Parameter Annotations
 * [@ContentParam](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@ContentParam)
-* [@DefaultValue](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@DefaultValue)
-* [@HeaderParam](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@HeaderParam)
-* [@HttpHeaders](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@HttpHeaders)
-* [@PathParam](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@PathParam)
-* [@QueryParam](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@QueryParam)
+* [@HttpHeaders] Binds all name value pairs of a HTTP header to a resource method parameter. The type T of the annotated parameter must be java.lang.String.
