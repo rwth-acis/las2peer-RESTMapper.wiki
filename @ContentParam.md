@@ -5,7 +5,7 @@ You can use [@Consumes](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/@C
 ### Examples
 ```java
 @POST
-@Consumes({"audio/ogg","audio/mpeg"})
+@Consumes({"text/plain"})
 public String method1(@ContentParam String content)
 {
     return content;
