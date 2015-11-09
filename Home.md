@@ -12,4 +12,4 @@ LAS2peer-RESTMapper is a small library, which allows to map [REST](http://en.wik
 
 # Examples
 * [Compact Example Class](https://github.com/rwth-acis/LAS2peer-RESTMapper/wiki/Compact-Example-Class)
-* [Template Service] https://github.com/rwth-acis/LAS2peer-Template-Project/blob/master/src/main/i5/las2peer/services/servicePackage/TemplateService.java
+* [Template Service](https://github.com/rwth-acis/LAS2peer-Template-Project/blob/master/src/main/i5/las2peer/services/servicePackage/TemplateService.java)
